@@ -26,8 +26,8 @@ def apply_custom_theme():
         
         /* Premium Buttons */
         .stButton > button {
-            background-color: #10B981 !important; /* Deep Emerald */
-            color: #FFFFFF !important;
+            background-color: #10B981; /* Deep Emerald */
+            color: #FFFFFF;
             border-radius: 6px;
             border: none;
             padding: 0.5rem 1rem;
@@ -36,7 +36,7 @@ def apply_custom_theme():
             width: 100%;
         }
         .stButton > button:hover {
-            background-color: #059669 !important;
+            background-color: #059669;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
         }
         
@@ -67,30 +67,45 @@ def apply_custom_theme():
             font-weight: 600;
         }
 
+        .stMultiSelect svg {
+            color: #F8FAFC !important;
+        }
+
+        /* Metric Cards */
+        [data-testid="stMetric"] {
+            background-color: #1E293B;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 1rem;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+        }
+        [data-testid="stMetricValue"] {
+            font-size: 1.875rem;
+            font-weight: 700;
+            color: #F8FAFC;
+        }
+        [data-testid="stMetricLabel"] {
+            color: #94A3B8;
+            font-weight: 500;
+            font-size: 0.875rem;
+        }
+
+        /* DataFrames / Tables */
+        [data-testid="stDataFrame"] {
+            border: 1px solid #334155;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
         /* Subheaders */
         h3 {
             color: #E2E8F0;
-            font-size: 1.15rem !important;
+            font-size: 1.25rem !important;
             font-weight: 600 !important;
-            margin-bottom: 0.5rem !important;
-            padding-bottom: 0.25rem;
-        }
-        
-        /* Streamlit Tabs Styling */
-        .stTabs [data-baseweb="tab-list"] {
-            gap: 10px;
-        }
-        .stTabs [data-baseweb="tab"] {
-            background-color: transparent !important;
-            color: #94A3B8 !important;
-            border-radius: 4px 4px 0 0;
-            padding-top: 0.5rem;
+            margin-bottom: 1rem !important;
+            margin-top: 2rem !important;
+            border-bottom: 1px solid #1E293B;
             padding-bottom: 0.5rem;
-            font-weight: 500;
-        }
-        .stTabs [aria-selected="true"] {
-            color: #10B981 !important;
-            border-bottom-color: #10B981 !important;
         }
     </style>
     """

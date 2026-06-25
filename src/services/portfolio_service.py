@@ -24,6 +24,7 @@ from src.models.portfolio_models import (
     PortfolioResult,
 )
 
+
 from src.config import DEFAULT_BENCHMARK
 
 from src.config import (
