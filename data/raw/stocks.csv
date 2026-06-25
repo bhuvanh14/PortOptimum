@@ -1,0 +1,524 @@
+Ticker,Company,Sector,Industry,Exchange,Country
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+ABBV,AbbVie,Health Care,Biotechnology,NYSE/NASDAQ,USA
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+ACN,Accenture,Information Technology,IT Consulting & Other Services,NYSE/NASDAQ,USA
+ADBE,Adobe Inc.,Information Technology,Application Software,NYSE/NASDAQ,USA
+ADI,Analog Devices,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,NYSE/NASDAQ,USA
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,NYSE/NASDAQ,USA
+ADSK,Autodesk,Information Technology,Application Software,NYSE/NASDAQ,USA
+AEE,Ameren,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+AEP,American Electric Power,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,NYSE/NASDAQ,USA
+AFL,Aflac,Financials,Life & Health Insurance,NYSE/NASDAQ,USA
+AIG,American International Group,Financials,Multi-line Insurance,NYSE/NASDAQ,USA
+AIZ,Assurant,Financials,Multi-line Insurance,NYSE/NASDAQ,USA
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,NYSE/NASDAQ,USA
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,NYSE/NASDAQ,USA
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+ALGN,Align Technology,Health Care,Health Care Supplies,NYSE/NASDAQ,USA
+ALL,Allstate,Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+ALLE,Allegion,Industrials,Building Products,NYSE/NASDAQ,USA
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,NYSE/NASDAQ,USA
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,NYSE/NASDAQ,USA
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+AME,Ametek,Industrials,Electrical Components & Equipment,NYSE/NASDAQ,USA
+AMGN,Amgen,Health Care,Biotechnology,NYSE/NASDAQ,USA
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+AMT,American Tower,Real Estate,Telecom Tower REITs,NYSE/NASDAQ,USA
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,NYSE/NASDAQ,USA
+ANET,Arista Networks,Information Technology,Communications Equipment,NYSE/NASDAQ,USA
+AON,Aon plc,Financials,Insurance Brokers,NYSE/NASDAQ,USA
+AOS,A. O. Smith,Industrials,Building Products,NYSE/NASDAQ,USA
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+APD,Air Products,Materials,Industrial Gases,NYSE/NASDAQ,USA
+APH,Amphenol,Information Technology,Electronic Components,NYSE/NASDAQ,USA
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+APP,AppLovin,Information Technology,Application Software,NYSE/NASDAQ,USA
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,NYSE/NASDAQ,USA
+ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,NYSE/NASDAQ,USA
+ARES,Ares Management,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+ASIANPAINT.NS,Asian Paints,Materials,Paints,NSE,India
+ATO,Atmos Energy,Utilities,Gas Utilities,NYSE/NASDAQ,USA
+AVB,AvalonBay Communities,Real Estate,Multi-Family Residential REITs,NYSE/NASDAQ,USA
+AVGO,Broadcom,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,NYSE/NASDAQ,USA
+AWK,American Water Works,Utilities,Water Utilities,NYSE/NASDAQ,USA
+AXISBANK.NS,Axis Bank,Financial,Banking,NSE,India
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+AXP,American Express,Financials,Consumer Finance,NYSE/NASDAQ,USA
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,NYSE/NASDAQ,USA
+BA,Boeing,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+BAC,Bank of America,Financials,Diversified Banks,NYSE/NASDAQ,USA
+BAJFINANCE.NS,Bajaj Finance,Financial,NBFC,NSE,India
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",NYSE/NASDAQ,USA
+BAX,Baxter International,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,NYSE/NASDAQ,USA
+BDX,Becton Dickinson,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+BF.B,Brown–Forman,Consumer Staples,Distillers & Vintners,NYSE/NASDAQ,USA
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,NYSE/NASDAQ,USA
+BHARTIARTL.NS,Bharti Airtel,Telecom,Telecom,NSE,India
+BIIB,Biogen,Health Care,Biotechnology,NYSE/NASDAQ,USA
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,NYSE/NASDAQ,USA
+BLDR,Builders FirstSource,Industrials,Building Products,NYSE/NASDAQ,USA
+BLK,BlackRock,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
+BNY,BNY Mellon,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,NYSE/NASDAQ,USA
+BRK.B,Berkshire Hathaway,Financials,Multi-Sector Holdings,NYSE/NASDAQ,USA
+BRO,Brown & Brown,Financials,Insurance Brokers,NYSE/NASDAQ,USA
+BSX,Boston Scientific,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+BXP,"BXP, Inc.",Real Estate,Office REITs,NYSE/NASDAQ,USA
+C,Citigroup,Financials,Diversified Banks,NYSE/NASDAQ,USA
+CAG,Conagra Brands,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+CAH,Cardinal Health,Health Care,Health Care Distributors,NYSE/NASDAQ,USA
+CARR,Carrier Global,Industrials,Building Products,NYSE/NASDAQ,USA
+CASY,Casey's,Consumer Staples,Food Retail,NYSE/NASDAQ,USA
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE/NASDAQ,USA
+CB,Chubb Limited,Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+CBRE,CBRE Group,Real Estate,Real Estate Services,NYSE/NASDAQ,USA
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,NYSE/NASDAQ,USA
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+CDNS,Cadence Design Systems,Information Technology,Application Software,NYSE/NASDAQ,USA
+CDW,CDW Corporation,Information Technology,Technology Distributors,NYSE/NASDAQ,USA
+CEG,Constellation Energy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,NYSE/NASDAQ,USA
+CFG,Citizens Financial Group,Financials,Regional Banks,NYSE/NASDAQ,USA
+CHD,Church & Dwight,Consumer Staples,Household Products,NYSE/NASDAQ,USA
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,NYSE/NASDAQ,USA
+CHTR,Charter Communications,Communication Services,Cable & Satellite,NYSE/NASDAQ,USA
+CI,Cigna,Health Care,Health Care Services,NYSE/NASDAQ,USA
+CIEN,Ciena,Information Technology,Communications Equipment,NYSE/NASDAQ,USA
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+CL,Colgate-Palmolive,Consumer Staples,Household Products,NYSE/NASDAQ,USA
+CLX,Clorox,Consumer Staples,Household Products,NYSE/NASDAQ,USA
+CMCSA,Comcast,Communication Services,Cable & Satellite,NYSE/NASDAQ,USA
+CME,CME Group,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,NYSE/NASDAQ,USA
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE/NASDAQ,USA
+CMS,CMS Energy,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+CNC,Centene Corporation,Health Care,Managed Health Care,NYSE/NASDAQ,USA
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+COF,Capital One,Financials,Consumer Finance,NYSE/NASDAQ,USA
+COHR,Coherent Corp.,Information Technology,Electronic Components,NYSE/NASDAQ,USA
+COIN,Coinbase,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+COO,Cooper Companies (The),Health Care,Health Care Supplies,NYSE/NASDAQ,USA
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+COR,Cencora,Health Care,Health Care Distributors,NYSE/NASDAQ,USA
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,NYSE/NASDAQ,USA
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+CPRT,Copart,Industrials,Diversified Support Services,NYSE/NASDAQ,USA
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,NYSE/NASDAQ,USA
+CRH,CRH plc,Materials,Construction Materials,NYSE/NASDAQ,USA
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+CRM,Salesforce,Information Technology,Application Software,NYSE/NASDAQ,USA
+CRWD,CrowdStrike,Information Technology,Systems Software,NYSE/NASDAQ,USA
+CSCO,Cisco,Information Technology,Communications Equipment,NYSE/NASDAQ,USA
+CSGP,CoStar Group,Real Estate,Real Estate Services,NYSE/NASDAQ,USA
+CSX,CSX Corporation,Industrials,Rail Transportation,NYSE/NASDAQ,USA
+CTAS,Cintas,Industrials,Diversified Support Services,NYSE/NASDAQ,USA
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,NYSE/NASDAQ,USA
+CTVA,Corteva,Materials,Fertilizers & Agricultural Chemicals,NYSE/NASDAQ,USA
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,NYSE/NASDAQ,USA
+CVS,CVS Health,Health Care,Health Care Services,NYSE/NASDAQ,USA
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,NYSE/NASDAQ,USA
+D,Dominion Energy,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+DAL,Delta Air Lines,Industrials,Passenger Airlines,NYSE/NASDAQ,USA
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,NYSE/NASDAQ,USA
+DD,DuPont,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+DDOG,Datadog,Information Technology,Application Software,NYSE/NASDAQ,USA
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,NYSE/NASDAQ,USA
+DECK,Deckers Brands,Consumer Discretionary,Footwear,NYSE/NASDAQ,USA
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,NYSE/NASDAQ,USA
+DGX,Quest Diagnostics,Health Care,Health Care Services,NYSE/NASDAQ,USA
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,NYSE/NASDAQ,USA
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,NYSE/NASDAQ,USA
+DLR,Digital Realty,Real Estate,Data Center REITs,NYSE/NASDAQ,USA
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,NYSE/NASDAQ,USA
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,NYSE/NASDAQ,USA
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+DOW,Dow Inc.,Materials,Commodity Chemicals,NYSE/NASDAQ,USA
+DPZ,Domino's,Consumer Discretionary,Restaurants,NYSE/NASDAQ,USA
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,NYSE/NASDAQ,USA
+DTE,DTE Energy,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+DUK,Duke Energy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+DVA,DaVita,Health Care,Health Care Services,NYSE/NASDAQ,USA
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+DXCM,Dexcom,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+EA,Electronic Arts,Communication Services,Interactive Home Entertainment,NYSE/NASDAQ,USA
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,NYSE/NASDAQ,USA
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,NYSE/NASDAQ,USA
+ECL,Ecolab,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+ED,Consolidated Edison,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+EFX,Equifax,Industrials,Research & Consulting Services,NYSE/NASDAQ,USA
+EG,Everest Group,Financials,Reinsurance,NYSE/NASDAQ,USA
+EIX,Edison International,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,NYSE/NASDAQ,USA
+ELV,Elevance Health,Health Care,Managed Health Care,NYSE/NASDAQ,USA
+EME,Emcor,Industrials,Construction & Engineering,NYSE/NASDAQ,USA
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,NYSE/NASDAQ,USA
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+EQIX,Equinix,Real Estate,Data Center REITs,NYSE/NASDAQ,USA
+EQR,Equity Residential,Real Estate,Multi-Family Residential REITs,NYSE/NASDAQ,USA
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+ERIE,Erie Indemnity,Financials,Insurance Brokers,NYSE/NASDAQ,USA
+ES,Eversource Energy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,NYSE/NASDAQ,USA
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,NYSE/NASDAQ,USA
+ETR,Entergy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+EVRG,Evergy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+EXC,Exelon,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,NYSE/NASDAQ,USA
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,NYSE/NASDAQ,USA
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,NYSE/NASDAQ,USA
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+FAST,Fastenal,Industrials,Trading Companies & Distributors,NYSE/NASDAQ,USA
+FCX,Freeport-McMoRan,Materials,Copper,NYSE/NASDAQ,USA
+FDS,FactSet,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+FDX,FedEx,Industrials,Air Freight & Logistics,NYSE/NASDAQ,USA
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,NYSE/NASDAQ,USA
+FE,FirstEnergy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,NYSE/NASDAQ,USA
+FICO,Fair Isaac,Information Technology,Application Software,NYSE/NASDAQ,USA
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+FISV,Fiserv,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+FITB,Fifth Third Bancorp,Financials,Regional Banks,NYSE/NASDAQ,USA
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,NYSE/NASDAQ,USA
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,NYSE/NASDAQ,USA
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,NYSE/NASDAQ,USA
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,NYSE/NASDAQ,USA
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,NYSE/NASDAQ,USA
+FSLR,First Solar,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+FTNT,Fortinet,Information Technology,Systems Software,NYSE/NASDAQ,USA
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+GD,General Dynamics,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,NYSE/NASDAQ,USA
+GE,GE Aerospace,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+GEHC,GE HealthCare,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+GEN,Gen Digital,Information Technology,Systems Software,NYSE/NASDAQ,USA
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,NYSE/NASDAQ,USA
+GILD,Gilead Sciences,Health Care,Biotechnology,NYSE/NASDAQ,USA
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+GL,Globe Life,Financials,Life & Health Insurance,NYSE/NASDAQ,USA
+GLW,Corning Inc.,Information Technology,Electronic Components,NYSE/NASDAQ,USA
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,NYSE/NASDAQ,USA
+GNRC,Generac,Industrials,Electrical Components & Equipment,NYSE/NASDAQ,USA
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,NYSE/NASDAQ,USA
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,NYSE/NASDAQ,USA
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,NYSE/NASDAQ,USA
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,NYSE/NASDAQ,USA
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,NYSE/NASDAQ,USA
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,NYSE/NASDAQ,USA
+HAS,Hasbro,Consumer Discretionary,Leisure Products,NYSE/NASDAQ,USA
+HBAN,Huntington Bancshares,Financials,Regional Banks,NYSE/NASDAQ,USA
+HCA,HCA Healthcare,Health Care,Health Care Facilities,NYSE/NASDAQ,USA
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,NYSE/NASDAQ,USA
+HDFCBANK.NS,HDFC Bank,Financial,Banking,NSE,India
+HIG,Hartford (The),Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+HINDUNILVR.NS,Hindustan Unilever,Consumer,FMCG,NSE,India
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+HON,Honeywell,Industrials,Industrial Conglomerates,NYSE/NASDAQ,USA
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,NYSE/NASDAQ,USA
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+HSIC,Henry Schein,Health Care,Health Care Distributors,NYSE/NASDAQ,USA
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,NYSE/NASDAQ,USA
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+HUM,Humana,Health Care,Managed Health Care,NYSE/NASDAQ,USA
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage,NYSE/NASDAQ,USA
+IBM,IBM,Information Technology,IT Consulting & Other Services,NYSE/NASDAQ,USA
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+ICICIBANK.NS,ICICI Bank,Financial,Banking,NSE,India
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+INCY,Incyte,Health Care,Biotechnology,NYSE/NASDAQ,USA
+INFY.NS,Infosys,Technology,IT Services,NSE,India
+INTC,Intel,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+INTU,Intuit,Information Technology,Application Software,NYSE/NASDAQ,USA
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,NYSE/NASDAQ,USA
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,NYSE/NASDAQ,USA
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,NYSE/NASDAQ,USA
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+IT,Gartner,Information Technology,IT Consulting & Other Services,NYSE/NASDAQ,USA
+ITC.NS,ITC,Consumer,Consumer Goods,NSE,India
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+IVZ,Invesco,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+J,Jacobs Solutions,Industrials,Construction & Engineering,NYSE/NASDAQ,USA
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,NYSE/NASDAQ,USA
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,NYSE/NASDAQ,USA
+JCI,Johnson Controls,Industrials,Building Products,NYSE/NASDAQ,USA
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
+JPM,JPMorgan Chase,Financials,Diversified Banks,NYSE/NASDAQ,USA
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NYSE/NASDAQ,USA
+KEY,KeyCorp,Financials,Regional Banks,NYSE/NASDAQ,USA
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,NYSE/NASDAQ,USA
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+KIM,Kimco Realty,Real Estate,Retail REITs,NYSE/NASDAQ,USA
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,NYSE/NASDAQ,USA
+KMB,Kimberly-Clark,Consumer Staples,Household Products,NYSE/NASDAQ,USA
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,NYSE/NASDAQ,USA
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NYSE/NASDAQ,USA
+KOTAKBANK.NS,Kotak Mahindra Bank,Financial,Banking,NSE,India
+KR,Kroger,Consumer Staples,Food Retail,NYSE/NASDAQ,USA
+KVUE,Kenvue,Consumer Staples,Personal Care Products,NYSE/NASDAQ,USA
+L,Loews Corporation,Financials,Multi-line Insurance,NYSE/NASDAQ,USA
+LDOS,Leidos,Industrials,Diversified Support Services,NYSE/NASDAQ,USA
+LEN,Lennar,Consumer Discretionary,Homebuilding,NYSE/NASDAQ,USA
+LH,Labcorp,Health Care,Health Care Services,NYSE/NASDAQ,USA
+LHX,L3Harris,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+LII,Lennox International,Industrials,Building Products,NYSE/NASDAQ,USA
+LIN,Linde plc,Materials,Industrial Gases,NYSE/NASDAQ,USA
+LITE,Lumentum,Information Technology,Communications Equipment,NYSE/NASDAQ,USA
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+LNT,Alliant Energy,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,NYSE/NASDAQ,USA
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,NYSE/NASDAQ,USA
+LT.NS,Larsen & Toubro,Industrials,Construction,NSE,India
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE/NASDAQ,USA
+LUV,Southwest Airlines,Industrials,Passenger Airlines,NYSE/NASDAQ,USA
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,NYSE/NASDAQ,USA
+LYB,LyondellBasell,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,NYSE/NASDAQ,USA
+MA,Mastercard,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,NYSE/NASDAQ,USA
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+MARUTI.NS,Maruti Suzuki,Automobile,Automobile,NSE,India
+MAS,Masco,Industrials,Building Products,NYSE/NASDAQ,USA
+MCD,McDonald's,Consumer Discretionary,Restaurants,NYSE/NASDAQ,USA
+MCHP,Microchip Technology,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+MCK,McKesson Corporation,Health Care,Health Care Distributors,NYSE/NASDAQ,USA
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+MDT,Medtronic,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+MET,MetLife,Financials,Life & Health Insurance,NYSE/NASDAQ,USA
+META,Meta Platforms,Communication Services,Interactive Media & Services,NYSE/NASDAQ,USA
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,NYSE/NASDAQ,USA
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+MLM,Martin Marietta Materials,Materials,Construction Materials,NYSE/NASDAQ,USA
+MMM,3M,Industrials,Industrial Conglomerates,NYSE/NASDAQ,USA
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NYSE/NASDAQ,USA
+MO,Altria,Consumer Staples,Tobacco,NYSE/NASDAQ,USA
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,NYSE/NASDAQ,USA
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,NYSE/NASDAQ,USA
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+MRK,Merck & Co.,Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
+MRNA,Moderna,Health Care,Biotechnology,NYSE/NASDAQ,USA
+MRSH,Marsh McLennan,Financials,Insurance Brokers,NYSE/NASDAQ,USA
+MRVL,Marvell Technology,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,NYSE/NASDAQ,USA
+MSCI,MSCI Inc.,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+MSFT,Microsoft,Information Technology,Systems Software,NYSE/NASDAQ,USA
+MSI,Motorola Solutions,Information Technology,Communications Equipment,NYSE/NASDAQ,USA
+MTB,M&T Bank,Financials,Regional Banks,NYSE/NASDAQ,USA
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+MU,Micron Technology,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+NEE,NextEra Energy,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+NEM,Newmont,Materials,Gold,NYSE/NASDAQ,USA
+NFLX,Netflix,Communication Services,Movies & Entertainment,NYSE/NASDAQ,USA
+NI,NiSource,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE/NASDAQ,USA
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+NOW,ServiceNow,Information Technology,Systems Software,NYSE/NASDAQ,USA
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,NYSE/NASDAQ,USA
+NSC,Norfolk Southern,Industrials,Rail Transportation,NYSE/NASDAQ,USA
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+NTPC.NS,NTPC,Utilities,Power,NSE,India
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+NUE,Nucor,Materials,Steel,NYSE/NASDAQ,USA
+NVDA,Nvidia,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,NYSE/NASDAQ,USA
+NWS,News Corp (Class B),Communication Services,Publishing,NYSE/NASDAQ,USA
+NWSA,News Corp (Class A),Communication Services,Publishing,NYSE/NASDAQ,USA
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+O,Realty Income,Real Estate,Retail REITs,NYSE/NASDAQ,USA
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,NYSE/NASDAQ,USA
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,NYSE/NASDAQ,USA
+OMC,Omnicom Group,Communication Services,Advertising,NYSE/NASDAQ,USA
+ON,ON Semiconductor,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+ORCL,Oracle Corporation,Information Technology,Application Software,NYSE/NASDAQ,USA
+ORLY,O’Reilly Automotive,Consumer Discretionary,Automotive Retail,NYSE/NASDAQ,USA
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+PANW,Palo Alto Networks,Information Technology,Systems Software,NYSE/NASDAQ,USA
+PAYX,Paychex,Industrials,Human Resource & Employment Services,NYSE/NASDAQ,USA
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE/NASDAQ,USA
+PCG,PG&E Corporation,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,NYSE/NASDAQ,USA
+PFE,Pfizer,Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
+PFG,Principal Financial Group,Financials,Life & Health Insurance,NYSE/NASDAQ,USA
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,NYSE/NASDAQ,USA
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,NYSE/NASDAQ,USA
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,NYSE/NASDAQ,USA
+PLD,Prologis,Real Estate,Industrial REITs,NYSE/NASDAQ,USA
+PLTR,Palantir Technologies,Information Technology,Application Software,NYSE/NASDAQ,USA
+PM,Philip Morris International,Consumer Staples,Tobacco,NYSE/NASDAQ,USA
+PNC,PNC Financial Services,Financials,Diversified Banks,NYSE/NASDAQ,USA
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+PODD,Insulet Corporation,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+POWERGRID.NS,Power Grid,Utilities,Power,NSE,India
+PPG,PPG Industries,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+PPL,PPL Corporation,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+PRU,Prudential Financial,Financials,Life & Health Insurance,NYSE/NASDAQ,USA
+PSA,Public Storage,Real Estate,Self-Storage REITs,NYSE/NASDAQ,USA
+PSKY,Paramount Skydance Corporation,Communication Services,Movies & Entertainment,NYSE/NASDAQ,USA
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,NYSE/NASDAQ,USA
+PTC,PTC Inc.,Information Technology,Application Software,NYSE/NASDAQ,USA
+PWR,Quanta Services,Industrials,Construction & Engineering,NYSE/NASDAQ,USA
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,NYSE/NASDAQ,USA
+QCOM,Qualcomm,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",NYSE/NASDAQ,USA
+REG,Regency Centers,Real Estate,Retail REITs,NYSE/NASDAQ,USA
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,NYSE/NASDAQ,USA
+RELIANCE.NS,Reliance Industries,Energy,Oil & Gas,NSE,India
+RF,Regions Financial Corporation,Financials,Regional Banks,NYSE/NASDAQ,USA
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,NYSE/NASDAQ,USA
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE/NASDAQ,USA
+RMD,ResMed,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,NYSE/NASDAQ,USA
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,NYSE/NASDAQ,USA
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,NYSE/NASDAQ,USA
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,NYSE/NASDAQ,USA
+RSG,Republic Services,Industrials,Environmental & Facilities Services,NYSE/NASDAQ,USA
+RTX,RTX Corporation,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+RVTY,Revvity,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,NYSE/NASDAQ,USA
+SBIN.NS,State Bank of India,Financial,Banking,NSE,India
+SBUX,Starbucks,Consumer Discretionary,Restaurants,NYSE/NASDAQ,USA
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,NYSE/NASDAQ,USA
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,NYSE/NASDAQ,USA
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,NYSE/NASDAQ,USA
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+SNPS,Synopsys,Information Technology,Application Software,NYSE/NASDAQ,USA
+SO,Southern Company,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+SOLV,Solventum,Health Care,Health Care Technology,NYSE/NASDAQ,USA
+SPG,Simon Property Group,Real Estate,Retail REITs,NYSE/NASDAQ,USA
+SPGI,S&P Global,Financials,Financial Exchanges & Data,NYSE/NASDAQ,USA
+SRE,Sempra,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+STE,Steris,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+STLD,Steel Dynamics,Materials,Steel,NYSE/NASDAQ,USA
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,NYSE/NASDAQ,USA
+SUNPHARMA.NS,Sun Pharma,Healthcare,Pharmaceuticals,NSE,India
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,NYSE/NASDAQ,USA
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+SYF,Synchrony Financial,Financials,Consumer Finance,NYSE/NASDAQ,USA
+SYK,Stryker Corporation,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+SYY,Sysco,Consumer Staples,Food Distributors,NYSE/NASDAQ,USA
+T,AT&T,Communication Services,Integrated Telecommunication Services,NYSE/NASDAQ,USA
+TAP,Molson Coors Beverage Company,Consumer Staples,Brewers,NYSE/NASDAQ,USA
+TCS.NS,Tata Consultancy Services,Technology,IT Services,NSE,India
+TDG,TransDigm Group,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,NYSE/NASDAQ,USA
+TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,NYSE/NASDAQ,USA
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,NYSE/NASDAQ,USA
+TFC,Truist Financial,Financials,Diversified Banks,NYSE/NASDAQ,USA
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,NYSE/NASDAQ,USA
+TITAN.NS,Titan,Consumer,Luxury Goods,NSE,India
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,NYSE/NASDAQ,USA
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,NYSE/NASDAQ,USA
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,NYSE/NASDAQ,USA
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,NYSE/NASDAQ,USA
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",NYSE/NASDAQ,USA
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,NYSE/NASDAQ,USA
+TRMB,Trimble Inc.,Information Technology,Application Software,NYSE/NASDAQ,USA
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,NYSE/NASDAQ,USA
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,NYSE/NASDAQ,USA
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,NYSE/NASDAQ,USA
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,NYSE/NASDAQ,USA
+TT,Trane Technologies,Industrials,Building Products,NYSE/NASDAQ,USA
+TTD,Trade Desk (The),Communication Services,Advertising,NYSE/NASDAQ,USA
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,NYSE/NASDAQ,USA
+TXN,Texas Instruments,Information Technology,Semiconductors,NYSE/NASDAQ,USA
+TXT,Textron,Industrials,Aerospace & Defense,NYSE/NASDAQ,USA
+TYL,Tyler Technologies,Information Technology,Application Software,NYSE/NASDAQ,USA
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,NYSE/NASDAQ,USA
+UBER,Uber,Industrials,Passenger Ground Transportation,NYSE/NASDAQ,USA
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,NYSE/NASDAQ,USA
+UHS,Universal Health Services,Health Care,Health Care Facilities,NYSE/NASDAQ,USA
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,NYSE/NASDAQ,USA
+ULTRACEMCO.NS,UltraTech Cement,Materials,Cement,NSE,India
+UNH,UnitedHealth Group,Health Care,Managed Health Care,NYSE/NASDAQ,USA
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,NYSE/NASDAQ,USA
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,NYSE/NASDAQ,USA
+URI,United Rentals,Industrials,Trading Companies & Distributors,NYSE/NASDAQ,USA
+USB,U.S. Bancorp,Financials,Diversified Banks,NYSE/NASDAQ,USA
+V,Visa Inc.,Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+VEEV,Veeva Systems,Health Care,Health Care Technology,NYSE/NASDAQ,USA
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,NYSE/NASDAQ,USA
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,NYSE/NASDAQ,USA
+VLTO,Veralto,Industrials,Environmental & Facilities Services,NYSE/NASDAQ,USA
+VMC,Vulcan Materials Company,Materials,Construction Materials,NYSE/NASDAQ,USA
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,NYSE/NASDAQ,USA
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,NYSE/NASDAQ,USA
+VRT,Vertiv,Industrials,Electrical Components & Equipment,NYSE/NASDAQ,USA
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,NYSE/NASDAQ,USA
+VST,Vistra Corp.,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+VTR,Ventas,Real Estate,Health Care REITs,NYSE/NASDAQ,USA
+VTRS,Viatris,Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,NYSE/NASDAQ,USA
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,NYSE/NASDAQ,USA
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,NYSE/NASDAQ,USA
+WBD,Warner Bros. Discovery,Communication Services,Broadcasting,NYSE/NASDAQ,USA
+WDAY,"Workday, Inc.",Information Technology,Application Software,NYSE/NASDAQ,USA
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",NYSE/NASDAQ,USA
+WEC,WEC Energy Group,Utilities,Electric Utilities,NYSE/NASDAQ,USA
+WELL,Welltower,Real Estate,Health Care REITs,NYSE/NASDAQ,USA
+WFC,Wells Fargo,Financials,Diversified Banks,NYSE/NASDAQ,USA
+WM,Waste Management,Industrials,Environmental & Facilities Services,NYSE/NASDAQ,USA
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,NYSE/NASDAQ,USA
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,NYSE/NASDAQ,USA
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,NYSE/NASDAQ,USA
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,NYSE/NASDAQ,USA
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,NYSE/NASDAQ,USA
+WTW,Willis Towers Watson,Financials,Insurance Brokers,NYSE/NASDAQ,USA
+WY,Weyerhaeuser,Real Estate,Timber REITs,NYSE/NASDAQ,USA
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,NYSE/NASDAQ,USA
+XEL,Xcel Energy,Utilities,Multi-Utilities,NYSE/NASDAQ,USA
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,NYSE/NASDAQ,USA
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,NYSE/NASDAQ,USA
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,NYSE/NASDAQ,USA
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,NYSE/NASDAQ,USA
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,NYSE/NASDAQ,USA
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,NYSE/NASDAQ,USA
+ZTS,Zoetis,Health Care,Pharmaceuticals,NYSE/NASDAQ,USA
